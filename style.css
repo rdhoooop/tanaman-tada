@@ -1,0 +1,33 @@
+/* style.css untuk TADA - Tanaman Dapur */
+:root{
+  --bg: #fffef6;
+  --accent: #3a8a3a;
+  --card: #ffffff;
+  --muted: #333;
+}
+*{box-sizing:border-box}
+body{
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  margin:0;
+  color:var(--muted);
+  line-height:1.6;
+}
+header{
+  background:var(--accent);
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+header p{margin:6px 0 0 0; font-size:0.95rem}
+main{padding:18px; max-width:900px; margin:0 auto}
+h2{color:var(--accent); margin-top:0}
+.card{background:var(--card); border-radius:10px; padding:14px; margin:12px 0; box-shadow:0 2px 6px rgba(0,0,0,0.08)}
+.list .card{display:block}
+.intro{font-size:0.98rem}
+.tips ul{padding-left:18px}
+footer{background:var(--accent); color:white; padding:10px; text-align:center; margin-top:20px}
+@media (min-width:700px){
+  .list .card{display:flex; gap:16px; align-items:flex-start}
+  .list .card h3{min-width:220px}
+}
